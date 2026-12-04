@@ -1,4 +1,4 @@
-package com.example;
+package com.example.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import net.fabricmc.api.ClientModInitializer;
